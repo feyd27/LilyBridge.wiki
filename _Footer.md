@@ -1,4 +1,16 @@
-Lily-Bridge.online 2025
+# Lily-Bridge.online 
+
+Lily Bridge is a research application designed to explore a simple but powerful question: Are blockchains ready for the Internet of Things (IoT)?
+
+At the heart of our system is an ESP32 device, diligently measuring temperature data every minute. This data stream is the foundation of our experiment.
+
+What Can You Do Here?
+
+Observe Data: Watch the real-time feed of temperature readings as they arrive from our IoT device.
+Become a Researcher: You have the power to select batches of this sensor data and permanently anchor them on one of two different distributed ledgers: IOTA Shimmer or Signum.
+Analyze the Results: Once uploaded, you can dive into our global statistics page. There, we track key performance metrics like upload latency, data size, and transaction costs.
+
+The system architecture is shown in the graph below. 
 
 ```mermaid
 graph TD
