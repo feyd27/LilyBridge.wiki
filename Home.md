@@ -16,26 +16,27 @@ Analyze the Results: Once uploaded, you can dive into our global statistics page
 ## System Architecture
 
 ```mermaid
-subgraph "IoT Device"
-        A[ ESP32 w/ Temp Sensor]
+graph TD
+    subgraph "IoT Device"
+        A[<i class="fa fa-thermometer-half"></i> ESP32 w/ Temp Sensor]
     end
-
+    
     subgraph "Cloud Infrastructure"
-        B[ MQTT Broker]
+        B[<i class="fa fa-server"></i> MQTT Broker]
     end
 
     subgraph "Lily Bridge Application"
-        C[ App Backend]
-        D[ Database]
-        E[ Web Frontend]
+        C[<i class="fa fa-cogs"></i> App Backend]
+        D[<i class="fa fa-database"></i> Database]
+        E[<i class="fa fa-desktop"></i> Web Frontend]
 
         C -- Stores Data --> D
         E -- Reads Data / Initiates Upload --> C
     end
 
     subgraph "Distributed Ledgers"
-        F[ IOTA Shimmer]
-        G[ Signum]
+        F[<i class="fa fa-link"></i> IOTA Shimmer]
+        G[<i class="fa fa-cube"></i> Signum]
     end
 
     A -- "Publishes Temp, Status, Errors" --> B
