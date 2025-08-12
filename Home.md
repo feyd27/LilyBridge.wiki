@@ -17,25 +17,25 @@ Analyze the Results: Once uploaded, you can dive into our global statistics page
 
 ```mermaid
 subgraph "IoT Device"
-        A[<i class="fa fa-thermometer-half"></i> ESP32 w/ Temp Sensor]
+        A[ ESP32 w/ Temp Sensor]
     end
 
     subgraph "Cloud Infrastructure"
-        B[<i class="fa fa-server"></i> MQTT Broker]
+        B[ MQTT Broker]
     end
 
     subgraph "Lily Bridge Application"
-        C[<i class="fa fa-cogs"></i> App Backend]
-        D[<i class="fa fa-database"></i> Database]
-        E[<i class="fa fa-desktop"></i> Web Frontend]
+        C[ App Backend]
+        D[ Database]
+        E[ Web Frontend]
 
         C -- Stores Data --> D
         E -- Reads Data / Initiates Upload --> C
     end
 
     subgraph "Distributed Ledgers"
-        F[<i class="fa fa-link"></i> IOTA Shimmer]
-        G[<i class="fa fa-cube"></i> Signum]
+        F[ IOTA Shimmer]
+        G[ Signum]
     end
 
     A -- "Publishes Temp, Status, Errors" --> B
