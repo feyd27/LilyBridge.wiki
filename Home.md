@@ -16,11 +16,10 @@ Analyze the Results: Once uploaded, you can dive into our global statistics page
 ## System Architecture
 
 ```mermaid
-graph TD
-    subgraph "IoT Device"
+subgraph "IoT Device"
         A[<i class="fa fa-thermometer-half"></i> ESP32 w/ Temp Sensor]
     end
-    
+
     subgraph "Cloud Infrastructure"
         B[<i class="fa fa-server"></i> MQTT Broker]
     end
@@ -49,7 +48,8 @@ graph TD
     style C fill:#48bb78,stroke:#333,stroke-width:2px
     style D fill:#48bb78,stroke:#333,stroke-width:2px
     style E fill:#48bb78,stroke:#333,stroke-width:2px
-    style F fill:#ed8936,stroke:#333,stroke-widData Flow Explained:
+    style F fill:#ed8936,stroke:#333,stroke-width:2px
+    style G fill:#ed8936,stroke:#333,stroke-width:2px
 
 ## Data Flow
 Sensor Data Publication: The ESP32 device reads the temperature and publishes this data (along with status or error messages) to specific topics on the MQTT Broker.
