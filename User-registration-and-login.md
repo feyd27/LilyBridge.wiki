@@ -1,1 +1,1 @@
-Add
+To access the application, users are required to create an account and complete a mandatory email verification process. Once your email is verified, you may log in to use all features. For security and account management purposes, we record the date and time of each login and log any attempts to reset a password. Beyond this essential information, no other personal user data is stored.
