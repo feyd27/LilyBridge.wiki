@@ -13,7 +13,10 @@ Observe Data: Watch the real-time feed of temperature readings as they arrive fr
 Become a Researcher: You have the power to select batches of this sensor data and permanently anchor them on one of two different distributed ledgers: IOTA Shimmer or Signum.
 Analyze the Results: Once uploaded, you can dive into our global statistics page. There, we track key performance metrics like upload latency, data size, and transaction costs.
 
+
+
 ## System Architecture
+
 
 ```mermaid
 graph TD
